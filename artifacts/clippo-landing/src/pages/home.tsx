@@ -324,9 +324,7 @@ function ProblemSection() {
           You save it.{" "}
           <span className="text-gray-300">You forget it.</span>
         </h2>
-        <p className="text-lg text-gray-400 max-w-md mx-auto mb-16 leading-relaxed">
-          Hours of content, gone. No notes, no action, no memory — just another saved video you'll never rewatch.
-        </p>
+        <p className="text-lg text-gray-400 max-w-md mx-auto mb-16 leading-relaxed">Hours of content, gone. No notes, no action, no memory, just another saved video you'll never rewatch.</p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-8">
           {/* Social media icons — faded, blurred */}
