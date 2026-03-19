@@ -1,0 +1,150 @@
+Privacy Policy
+
+Clipo Privacy Policy
+
+Last updated: [DATE]
+
+Clipo (“we”, “our”, or “us”) operates the Clipo mobile application and related services (the “Service”).
+
+This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our application.
+
+By using Clipo, you agree to the collection and use of information in accordance with this policy.
+
+⸻
+
+1. Information We Collect
+
+We may collect the following types of information.
+
+Account Information
+
+When you create an account, we may collect:
+	•	Email address
+	•	Name or username
+	•	Authentication identifiers from Apple or Google sign-in
+
+This information allows us to create and maintain your account.
+
+User Content
+
+When using Clipo, you may provide:
+	•	Video links (YouTube, TikTok, Instagram, etc.)
+	•	Uploaded video files
+	•	Generated transcripts
+	•	Generated notes, summaries, flashcards, or action plans
+
+This content is stored to provide the service and allow you to access your notes later.
+
+Usage Data
+
+We may automatically collect information such as:
+	•	Device type
+	•	Operating system version
+	•	App usage interactions
+	•	Error logs and crash data
+	•	IP address (used for security and fraud prevention)
+
+Subscription Information
+
+If you purchase a subscription, payments are processed by Apple through App Store In-App Purchases. We do not store your payment information.
+
+⸻
+
+2. How We Use Your Information
+
+We use collected information to:
+	•	Provide and maintain the Clipo service
+	•	Process videos and generate transcripts, summaries, and notes
+	•	Store and organize your saved content
+	•	Improve app performance and features
+	•	Provide customer support
+	•	Prevent fraud and misuse
+	•	Communicate important service updates
+
+⸻
+
+3. AI and Processing Services
+
+Clipo uses third-party artificial intelligence and transcription services to process content.
+
+These providers may include:
+	•	AI language processing services
+	•	Speech-to-text transcription services
+	•	Cloud storage providers
+
+Your video transcripts or text content may be securely transmitted to these providers for processing.
+
+We only share the data necessary to perform these functions.
+
+⸻
+
+4. Data Storage and Security
+
+We implement reasonable security measures to protect your information.
+
+These include:
+	•	Encrypted HTTPS connections
+	•	Secure cloud infrastructure
+	•	Restricted access to sensitive systems
+
+While we take reasonable precautions, no system is completely secure.
+
+⸻
+
+5. Data Retention
+
+We retain user data for as long as necessary to provide the Service.
+
+If you delete notes or videos within the app:
+	•	The data will be removed from active systems
+	•	Backup copies may remain temporarily
+
+If you delete your account, we will remove associated personal data within a reasonable timeframe.
+
+⸻
+
+6. Your Privacy Rights
+
+Depending on your location, you may have the right to:
+	•	Access your personal information
+	•	Correct inaccurate information
+	•	Request deletion of your data
+	•	Restrict certain data processing
+
+You can request this by contacting us at the email listed below.
+
+⸻
+
+7. Children’s Privacy
+
+Clipo is not intended for children under the age of 13.
+
+We do not knowingly collect personal information from children under 13. If we become aware that such data has been collected, it will be deleted.
+
+⸻
+
+8. Third-Party Links
+
+Clipo may allow users to import content from third-party platforms such as YouTube, TikTok, or Instagram.
+
+We are not responsible for the privacy practices of these platforms.
+
+We encourage users to review their respective privacy policies.
+
+⸻
+
+9. Changes to This Privacy Policy
+
+We may update this Privacy Policy periodically.
+
+When changes occur, we will update the “Last updated” date.
+
+Continued use of the Service after changes constitutes acceptance of the revised policy.
+
+⸻
+
+10. Contact Information
+
+If you have any questions about this Privacy Policy, you may contact us:
+
+Email: cliposupp@gmail.com

@@ -1,0 +1,142 @@
+Terms and Conditions
+
+Clipo Terms of Service
+
+Last updated: [DATE]
+
+These Terms of Service (“Terms”) govern your use of the Clipo application and services.
+
+By accessing or using Clipo, you agree to be bound by these Terms.
+
+⸻
+
+1. Use of the Service
+
+Clipo allows users to convert video content into transcripts, summaries, notes, flashcards, and other AI-generated outputs.
+
+You agree to use the service only for lawful purposes and in accordance with these Terms.
+
+⸻
+
+2. User Accounts
+
+To access certain features, you must create an account.
+
+You agree to:
+	•	Provide accurate information
+	•	Maintain the security of your account
+	•	Be responsible for all activities under your account
+
+We reserve the right to suspend or terminate accounts that violate these Terms.
+
+⸻
+
+3. User Content
+
+You retain ownership of content you submit to Clipo, including:
+	•	Uploaded videos
+	•	Video links
+	•	Generated notes
+
+By submitting content, you grant Clipo a limited license to process, store, and display that content solely to provide the Service.
+
+⸻
+
+4. AI Generated Content
+
+Clipo uses artificial intelligence to generate transcripts, summaries, notes, flashcards, and other outputs.
+
+These outputs may contain inaccuracies.
+
+Clipo does not guarantee the accuracy or completeness of AI-generated results.
+
+Users should independently verify important information.
+
+⸻
+
+5. Subscriptions and Payments
+
+Certain features of Clipo require a paid subscription.
+
+Subscriptions may include:
+	•	Weekly plans
+	•	Annual plans
+	•	Free trial periods
+
+Payments are processed through Apple’s App Store.
+
+Subscriptions automatically renew unless canceled at least 24 hours before the end of the billing period.
+
+You can manage or cancel subscriptions through your Apple account settings.
+
+⸻
+
+6. Free Plan Limitations
+
+Free users may have limitations including:
+	•	Daily video import limits
+	•	Maximum saved notes
+	•	Restricted AI usage
+
+These limitations may change at any time.
+
+⸻
+
+7. Acceptable Use
+
+You agree not to:
+	•	Use Clipo for illegal purposes
+	•	Upload copyrighted content you do not have permission to use
+	•	Attempt to reverse engineer the service
+	•	Interfere with platform security
+
+Violations may result in account suspension.
+
+⸻
+
+8. Intellectual Property
+
+All software, design, branding, and technology related to Clipo remain the property of the service owners.
+
+You may not copy, distribute, or reproduce any part of the service without permission.
+
+⸻
+
+9. Limitation of Liability
+
+To the maximum extent permitted by law, Clipo shall not be liable for:
+	•	Any indirect or consequential damages
+	•	Loss of data
+	•	Errors in AI generated summaries or notes
+
+Use of the Service is at your own risk.
+
+⸻
+
+10. Termination
+
+We reserve the right to suspend or terminate access to the Service if these Terms are violated.
+
+Users may delete their account at any time.
+
+⸻
+
+11. Changes to the Terms
+
+We may update these Terms periodically.
+
+Changes will take effect once posted.
+
+Continued use of the Service after updates constitutes acceptance of the new Terms.
+
+⸻
+
+12. Governing Law
+
+These Terms are governed by the laws of the applicable jurisdiction where the service operator resides.
+
+⸻
+
+13. Contact
+
+For questions about these Terms:
