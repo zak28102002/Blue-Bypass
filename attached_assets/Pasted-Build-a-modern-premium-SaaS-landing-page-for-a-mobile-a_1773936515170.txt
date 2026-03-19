@@ -1,0 +1,165 @@
+Build a modern, premium SaaS landing page for a mobile app called Clippo.
+
+🎯 Overall Style
+	•	Clean, minimal, Apple-style design
+	•	Color palette: pure white background + deep blue (#3B48F6)
+	•	Smooth gradients (blue → soft purple accents)
+	•	Soft shadows, glassmorphism, rounded corners
+	•	iOS-style UI with smooth animations
+	•	Premium, futuristic, slightly playful
+	•	Use SF Pro Rounded font style (bold, medium, heavy)
+
+⸻
+
+🧠 HERO SECTION (TOP)
+
+Layout:
+	•	Left: Text content
+	•	Right: 3D angled iPhones (like Quittr style) showing app screens
+	•	Floating soft glow behind phones (blue gradient)
+
+Content:
+
+Small badge:
+“Turn content into knowledge”
+
+Main headline:
+“Stop saving content you never use”
+
+Subheadline:
+“Clippo turns videos into clear notes, key ideas, and actions — instantly.”
+
+CTA buttons:
+	•	Primary: “Download App”
+	•	Secondary: “See how it works”
+
+Social proof:
+“Trusted by early users • Built for focus”
+
+⸻
+
+📱 3D PHONE SECTION (IMPORTANT)
+
+Create 3 floating iPhones angled in perspective, similar to the Quittr website:
+	•	Center phone: straight
+	•	Left/right: slightly rotated
+
+Use the screenshots provided:
+	1.	Home / dashboard
+	2.	Clipo AI chat screen
+	3.	Notes / summary screen
+
+Add:
+	•	Soft blue glow behind phones
+	•	Subtle floating animation
+	•	Depth + shadow for realism
+
+⸻
+
+⚡ PROBLEM SECTION
+
+Title:
+“You save it. You forget it.”
+
+Text:
+“Most content gets lost after you watch it. No structure, no action, no memory.”
+
+Visual:
+	•	Faded social media icons (TikTok, YouTube style)
+	•	Blur effect → transitioning into clean notes
+
+⸻
+
+🚀 SOLUTION SECTION
+
+Title:
+“Now it becomes useful”
+
+3 feature cards (rounded, minimal icons):
+	1.	Instant Notes
+“Turn any video into structured notes”
+	2.	Key Takeaways
+“See only what matters, instantly”
+	3.	Take Action
+“Turn ideas into clear steps”
+
+⸻
+
+🤖 CLIPO AI SECTION
+
+Design:
+	•	Chat UI preview (like your screenshot)
+	•	Rounded chat bubbles
+
+Title:
+“Meet Clipo”
+
+Text:
+“Ask anything about your saved notes. Get clarity, summaries, and answers instantly.”
+
+Example bubbles:
+User:
+“Summarize my notes”
+
+Clipo:
+“Here are your key insights…”
+
+⸻
+
+📊 VALUE / BENEFITS SECTION
+
+Use clean cards or soft graphs:
+	•	“Save time”
+	•	“Remember more”
+	•	“Take action faster”
+
+Optional:
+Add minimal animated progress bars or charts
+
+⸻
+
+🔒 FINAL CTA SECTION
+
+Background:
+	•	Blue gradient
+
+Text:
+“Start learning from what you watch”
+
+CTA:
+“Download Clippo”
+
+⸻
+
+🧩 FOOTER
+
+Minimal:
+	•	Logo
+	•	Links (Privacy, Terms)
+	•	Small text
+
+⸻
+
+🎨 DESIGN DETAILS
+	•	Use rounded elements everywhere
+	•	Buttons: pill-shaped, blue gradient
+	•	Add micro-interactions (hover, tap feel)
+	•	Smooth scroll transitions
+	•	Floating abstract blue blobs (like your app UI)
+	•	Keep everything breathable and spaced
+
+⸻
+
+⚠️ IMPORTANT NOTES
+	•	Use the Clippo logo provided (remove background, keep original)
+	•	Do NOT change logo design
+	•	Match app UI style (white + blue theme)
+	•	Keep it simple, premium, and mobile-first feel
+
+⸻
+
+💡 EXTRA (OPTIONAL BUT STRONG)
+
+Add small text under hero:
+
+“From scroll → to knowledge → to action”
