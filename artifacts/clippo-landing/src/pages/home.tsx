@@ -149,7 +149,6 @@ function HeroSection() {
           background: "linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0.85) 60%, #ffffff 100%)",
         }}
       />
-
       {/* Background blobs */}
       <div
         className="animate-blob absolute -top-32 -left-32 w-96 h-96 rounded-full opacity-30 blur-3xl"
@@ -159,7 +158,6 @@ function HeroSection() {
         className="animate-blob-delayed absolute top-1/3 -right-48 w-[500px] h-[500px] rounded-full opacity-20 blur-3xl"
         style={{ background: "radial-gradient(circle, #2e5bff, #90a8ff)" }}
       />
-
       <div className="relative z-10 max-w-6xl mx-auto px-6 w-full">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left: Text */}
@@ -188,9 +186,8 @@ function HeroSection() {
               <p
                 className="text-lg text-gray-500 leading-relaxed max-w-lg"
                 data-testid="hero-subheadline"
-              >
-                Clipo turns any video into clear notes, key ideas, and action steps — instantly.
-              </p>
+              >Clipo turns any video into clear notes,
+              key ideas, and action steps instantly.</p>
               <p className="text-sm font-medium" style={{ color: "#2e5bff", opacity: 0.7 }}>
                 From scroll → to knowledge → to action
               </p>
