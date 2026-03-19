@@ -143,9 +143,10 @@ function HeroSection() {
     >
       {/* Seamless bottom fade so no hard line */}
       <div
-        className="absolute bottom-0 left-0 right-0 h-48 pointer-events-none"
+        className="absolute bottom-0 left-0 right-0 pointer-events-none"
         style={{
-          background: "linear-gradient(to bottom, rgba(255,255,255,0) 0%, #ffffff 100%)",
+          height: "220px",
+          background: "linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0.85) 60%, #ffffff 100%)",
         }}
       />
 
@@ -166,19 +167,11 @@ function HeroSection() {
             {/* Badge — more refined, no generic pill */}
             <div className="flex items-center gap-2">
               <span
-                className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-widest uppercase"
+                className="inline-flex items-center text-xs font-semibold tracking-widest uppercase"
                 style={{ color: "#2e5bff", letterSpacing: "0.12em" }}
                 data-testid="hero-badge"
               >
-                <span
-                  className="w-4 h-px"
-                  style={{ background: "#2e5bff", display: "inline-block" }}
-                />
                 Turn content into knowledge
-                <span
-                  className="w-4 h-px"
-                  style={{ background: "#2e5bff", display: "inline-block" }}
-                />
               </span>
             </div>
 
@@ -309,7 +302,7 @@ function HeroSection() {
               <img
                 src={cloudPath}
                 alt="Clipo mascot"
-                style={{ width: "110px", height: "auto" }}
+                style={{ width: "160px", height: "auto" }}
               />
             </div>
           </div>
@@ -854,11 +847,14 @@ function Footer() {
           &copy; {new Date().getFullYear()} Clipo. All rights reserved.
         </p>
         <div className="flex items-center gap-6">
-          <a href="#" className="text-sm text-gray-400 hover:text-[#2e5bff] transition-colors" data-testid="footer-privacy">
+          <a href="/privacy" className="text-sm text-gray-400 hover:text-[#2e5bff] transition-colors" data-testid="footer-privacy">
             Privacy
           </a>
-          <a href="#" className="text-sm text-gray-400 hover:text-[#2e5bff] transition-colors" data-testid="footer-terms">
+          <a href="/terms" className="text-sm text-gray-400 hover:text-[#2e5bff] transition-colors" data-testid="footer-terms">
             Terms
+          </a>
+          <a href="mailto:cliposupp@gmail.com" className="text-sm text-gray-400 hover:text-[#2e5bff] transition-colors" data-testid="footer-contact">
+            Contact
           </a>
         </div>
       </div>
