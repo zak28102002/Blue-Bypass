@@ -200,7 +200,7 @@ function HeroSection() {
               data-testid="hero-social-proof"
             >
               <span className="flex -space-x-2">
-                {["#4facfe","#2e5bff","#7c3aed"].map((c, i) => (
+                {["#6b83ff","#2e5bff","#1a45e0"].map((c, i) => (
                   <span
                     key={i}
                     className="w-6 h-6 rounded-full border-2 border-white"
@@ -436,9 +436,9 @@ function AiSection() {
               <div
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium mb-6"
                 style={{
-                  background: "rgba(124, 58, 237, 0.07)",
-                  border: "1px solid rgba(124, 58, 237, 0.15)",
-                  color: "#7c3aed",
+                  background: "rgba(46, 91, 255, 0.07)",
+                  border: "1px solid rgba(46, 91, 255, 0.15)",
+                  color: "#2e5bff",
                 }}
               >
                 AI-powered
@@ -598,7 +598,7 @@ function ValueSection() {
       title: "Remember more",
       description: "Structured notes boost retention by over 70% vs passive watching",
       progress: 70,
-      color: "#7c3aed",
+      color: "#4a6fff",
       icon: (
         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
@@ -609,7 +609,7 @@ function ValueSection() {
       title: "Take action faster",
       description: "Clear next steps make it easy to apply what you learned immediately",
       progress: 92,
-      color: "#06b6d4",
+      color: "#1e46e8",
       icon: (
         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
@@ -740,36 +740,53 @@ function CtaSection() {
               Join early users turning content into knowledge. Download free today.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col items-center gap-4">
               <a
                 href="#"
-                className="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full font-semibold text-[#2e5bff] transition-all duration-200 hover:scale-105 active:scale-95"
+                className="inline-flex items-center justify-center gap-3 px-10 py-4 rounded-full font-bold text-lg text-[#2e5bff] transition-all duration-200 hover:scale-105 active:scale-95"
                 style={{
                   background: "white",
-                  boxShadow: "0 4px 20px rgba(0,0,0,0.2)",
+                  boxShadow: "0 8px 30px rgba(0,0,0,0.25)",
                 }}
-                data-testid="cta-app-store"
+                data-testid="cta-download-clippo"
               >
-                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                 </svg>
-                App Store
+                Download Clippo
               </a>
-              <a
-                href="#"
-                className="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full font-semibold transition-all duration-200 hover:scale-105 active:scale-95"
-                style={{
-                  background: "rgba(255,255,255,0.15)",
-                  border: "1.5px solid rgba(255,255,255,0.4)",
-                  color: "white",
-                }}
-                data-testid="cta-google-play"
-              >
-                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M3.18 23.76c.3.17.64.24.99.21L15.23 12 11.97 8.74 3.18 23.76zm18.62-11.43L19 10.85l-3.77 3.77 3.77 3.77 2.83-1.58c.8-.45.8-1.68-.03-2.48zM.15 1.08C.06 1.34 0 1.62 0 1.93v20.14c0 .31.06.59.15.85l.1.1L11.44 12 .25.98l-.1.1zm14.59 8.04L3.18.24c-.35-.2-.71-.24-1.03-.13L11.97 10.11l2.77-1z"/>
-                </svg>
-                Google Play
-              </a>
+              <div className="flex gap-3">
+                <a
+                  href="#"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full font-medium text-sm transition-all duration-200 hover:scale-105 active:scale-95"
+                  style={{
+                    background: "rgba(255,255,255,0.15)",
+                    border: "1.5px solid rgba(255,255,255,0.4)",
+                    color: "white",
+                  }}
+                  data-testid="cta-app-store"
+                >
+                  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                  </svg>
+                  App Store
+                </a>
+                <a
+                  href="#"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full font-medium text-sm transition-all duration-200 hover:scale-105 active:scale-95"
+                  style={{
+                    background: "rgba(255,255,255,0.15)",
+                    border: "1.5px solid rgba(255,255,255,0.4)",
+                    color: "white",
+                  }}
+                  data-testid="cta-google-play"
+                >
+                  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M3.18 23.76c.3.17.64.24.99.21L15.23 12 11.97 8.74 3.18 23.76zm18.62-11.43L19 10.85l-3.77 3.77 3.77 3.77 2.83-1.58c.8-.45.8-1.68-.03-2.48zM.15 1.08C.06 1.34 0 1.62 0 1.93v20.14c0 .31.06.59.15.85l.1.1L11.44 12 .25.98l-.1.1zm14.59 8.04L3.18.24c-.35-.2-.71-.24-1.03-.13L11.97 10.11l2.77-1z"/>
+                  </svg>
+                  Google Play
+                </a>
+              </div>
             </div>
           </div>
         </div>
