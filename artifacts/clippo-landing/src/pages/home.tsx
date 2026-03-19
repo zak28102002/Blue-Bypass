@@ -72,17 +72,22 @@ function Navbar() {
 function PhoneMockup({
   screenshot,
   style,
+  mobileScale,
 }: {
   screenshot: string;
   style?: React.CSSProperties;
+  mobileScale?: boolean;
 }) {
+  const w = mobileScale ? "clamp(155px, 42vw, 220px)" : "220px";
+  const h = mobileScale ? "clamp(330px, 90vw, 470px)" : "470px";
+
   return (
     <div style={style}>
       <div
         style={{
           position: "relative",
-          width: "220px",
-          height: "470px",
+          width: w,
+          height: h,
           background: "#1a1a2e",
           border: "6px solid #2a2a3e",
           borderRadius: "2.5rem",
@@ -159,7 +164,7 @@ function HeroSection() {
         style={{ background: "radial-gradient(circle, #2e5bff, #90a8ff)" }}
       />
       <div className="relative z-10 max-w-6xl mx-auto px-6 w-full">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Left: Text */}
           <div className="space-y-8 animate-fade-in-up">
             {/* Badge — more refined, no generic pill */}
@@ -196,7 +201,7 @@ function HeroSection() {
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="#download"
-                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full text-white font-semibold text-sm transition-all duration-200 hover:opacity-90 hover:scale-105 active:scale-95 shadow-lg"
+                className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-full text-white font-semibold text-sm transition-all duration-200 hover:opacity-90 hover:scale-105 active:scale-95 shadow-lg"
                 style={{ background: "linear-gradient(135deg, #2e5bff 0%, #5b7fff 100%)" }}
                 data-testid="hero-cta-primary"
               >
@@ -207,7 +212,7 @@ function HeroSection() {
               </a>
               <a
                 href="#how-it-works"
-                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm transition-all duration-200 hover:scale-105 active:scale-95"
+                className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-full font-semibold text-sm transition-all duration-200 hover:scale-105 active:scale-95"
                 style={{
                   background: "rgba(255,255,255,0.9)",
                   border: "1.5px solid rgba(46, 91, 255, 0.25)",
@@ -224,7 +229,7 @@ function HeroSection() {
             </div>
 
             <p
-              className="text-xs text-gray-400 flex items-center gap-2"
+              className="text-xs text-gray-400 flex flex-wrap items-center gap-2"
               data-testid="hero-social-proof"
             >
               <span className="flex -space-x-2">
@@ -241,7 +246,7 @@ function HeroSection() {
           </div>
 
           {/* Right: Phones + Cloud mascot */}
-          <div className="relative flex justify-center items-center h-[580px]">
+          <div className="relative flex justify-center items-center" style={{ height: "clamp(340px, 90vw, 580px)" }}>
             {/* Soft glow behind phones */}
             <div
               className="absolute inset-0"
@@ -252,8 +257,9 @@ function HeroSection() {
 
             {/* Phone group */}
             <div className="relative flex items-end justify-center gap-4" style={{ zIndex: 5 }}>
+              {/* Side phones — hidden on mobile, visible on lg+ */}
               <div
-                className="animate-float-delayed"
+                className="hidden lg:block animate-float-delayed"
                 style={{
                   transform: "perspective(1000px) rotateY(18deg) rotateX(3deg) translateY(30px) scale(0.88)",
                   marginBottom: "-20px",
@@ -263,6 +269,7 @@ function HeroSection() {
                 <PhoneMockup screenshot={screenMascot} />
               </div>
 
+              {/* Center phone — always visible, scaled for mobile */}
               <div
                 className="animate-float"
                 style={{
@@ -271,11 +278,11 @@ function HeroSection() {
                   zIndex: 10,
                 }}
               >
-                <PhoneMockup screenshot={screenHome} />
+                <PhoneMockup screenshot={screenHome} mobileScale />
               </div>
 
               <div
-                className="animate-float-delayed-2"
+                className="hidden lg:block animate-float-delayed-2"
                 style={{
                   transform: "perspective(1000px) rotateY(-18deg) rotateX(3deg) translateY(30px) scale(0.88)",
                   marginBottom: "-20px",
@@ -286,12 +293,12 @@ function HeroSection() {
               </div>
             </div>
 
-            {/* Cloud mascot — floats in bottom-right of phone cluster */}
+            {/* Cloud mascot */}
             <div
               className="animate-float-delayed absolute"
               style={{
-                bottom: "20px",
-                right: "0px",
+                bottom: "10px",
+                right: "10px",
                 zIndex: 20,
                 filter: "drop-shadow(0 8px 24px rgba(46,91,255,0.25))",
               }}
@@ -299,7 +306,8 @@ function HeroSection() {
               <img
                 src={cloudPath}
                 alt="Clipo mascot"
-                style={{ width: "160px", height: "auto" }}
+                className="w-20 lg:w-40"
+                style={{ height: "auto" }}
               />
             </div>
           </div>
@@ -320,7 +328,7 @@ function ProblemSection() {
         >
           The reality
         </p>
-        <h2 className="text-4xl lg:text-5xl font-extrabold text-gray-900 mb-5 tracking-tight">
+        <h2 className="text-3xl lg:text-5xl font-extrabold text-gray-900 mb-5 tracking-tight">
           You save it.{" "}
           <span className="text-gray-300">You forget it.</span>
         </h2>
@@ -354,7 +362,7 @@ function ProblemSection() {
           </div>
 
           {/* Arrow */}
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 rotate-90 sm:rotate-0">
             <svg className="w-8 h-8 text-gray-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 7l5 5m0 0l-5 5m5-5H6" />
             </svg>
@@ -430,7 +438,7 @@ function SolutionSection() {
           >
             The solution
           </p>
-          <h2 className="text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
+          <h2 className="text-3xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
             Now it becomes{" "}
             <span className="gradient-text">useful</span>
           </h2>
@@ -653,7 +661,7 @@ function ValueSection() {
           >
             Why Clipo
           </p>
-          <h2 className="text-4xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
+          <h2 className="text-3xl lg:text-5xl font-extrabold text-gray-900 tracking-tight">
             Built to make you{" "}
             <span className="gradient-text">smarter</span>
           </h2>
@@ -734,7 +742,7 @@ function CtaSection() {
     <section id="download" className="py-24 relative overflow-hidden bg-white">
       <div className="max-w-4xl mx-auto px-6">
         <div
-          className="relative rounded-3xl p-12 text-center overflow-hidden"
+          className="relative rounded-3xl px-6 py-10 sm:p-12 text-center overflow-hidden"
           style={{
             background: "linear-gradient(135deg, #1e46e8 0%, #2e5bff 50%, #5b7fff 100%)",
           }}
@@ -759,7 +767,7 @@ function CtaSection() {
                 style={{ width: "72px", height: "72px", objectFit: "contain" }}
               />
             </div>
-            <h2 className="text-4xl lg:text-5xl font-extrabold text-white mb-4 tracking-tight">
+            <h2 className="text-3xl lg:text-5xl font-extrabold text-white mb-4 tracking-tight">
               Start learning from
               <br />
               what you watch
@@ -785,7 +793,7 @@ function CtaSection() {
                 Download Clipo
               </a>
 
-              <div className="flex gap-3">
+              <div className="flex flex-wrap justify-center gap-3">
                 <a
                   href="#"
                   className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full font-medium text-sm transition-all duration-200 hover:scale-105 active:scale-95"
@@ -859,7 +867,7 @@ function Footer() {
 
 export default function Home() {
   return (
-    <div className="bg-white overflow-x-hidden">
+    <div className="bg-white overflow-x-hidden w-full max-w-full">
       <Navbar />
       <HeroSection />
       <ProblemSection />
